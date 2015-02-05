@@ -30,6 +30,9 @@ openssh
 
 ![image](https://cloud.githubusercontent.com/assets/517439/6061747/44713e6c-ad70-11e4-8081-19bd395e1bcb.png)
 
+Set nice font and text size. 
+![image](https://cloud.githubusercontent.com/assets/517439/6061957/14468fec-ad72-11e4-90ad-a96724ca607d.png)
+
 
 After completion of setup open shell and type following command.
 
