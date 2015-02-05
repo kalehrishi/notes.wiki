@@ -49,9 +49,35 @@ Run following commands one by one.
 ```bash
 git clone https://github.com/robbyrussell/oh-my-zsh.git ~/.oh-my-zsh
 [[ ! -e /etc/zshenv ]] && echo export PATH=/usr/bin:\$PATH > /etc/zshenv
+install --backup ~/.oh-my-zsh/templates/zshrc.zsh-template ~/.zshrc
 sed -i "s/$USER\:\/bin\/bash/$USER\:\/bin\/zsh/g" /etc/passwd
 /usr/bin/env zsh
 ```
+**changes to `.zshrc`**
+open zsh resource file in sublime. Its path is like `C:\cygwin64\home\UserName\.zshrc`
+
+comment this line:
+
+```bash
+#ZSH_THEME="robbyrussell"
+```
+add this line:
+
+```bash
+export ZSH_THEME="fino"
+```
+find and modify line like this:
+
+```bash
+plugins=(git)
+```
+to:
+
+```bash
+plugins=(git z vagrant)
+```
+You can play with themes and plugins you like.
+
 **Done**
 
 
@@ -60,9 +86,23 @@ http://192.168.0.100/vagrant/
 
 Download and install vagrant and virtual box from server.
 
+Accept to install network driver
+
+![image](https://cloud.githubusercontent.com/assets/517439/6062220/01c4c710-ad74-11e4-9fc3-f11982ef3857.png)
+
+After installing vagrant it will ask to restart PC.
+
+Now you can use vagrant:
+
 **Initialize box**
 ```bash
 vagrant box add debian75-x64-12 http://192.168.0.100/vagrant/debian75-x64-11.box
+```
+
+**Start virtual box**
+
+```bash
+vagrant up
 ```
 
 **Connect to box**
