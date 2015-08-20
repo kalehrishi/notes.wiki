@@ -1,3 +1,5 @@
+**Make sure you have 64 bit operating system.**
+
 **Installing cygwin, zsh, oh my cygwin**
 
 http://192.168.0.100/vagrant/
@@ -91,6 +93,14 @@ Accept to install network driver
 ![image](https://cloud.githubusercontent.com/assets/517439/6062220/01c4c710-ad74-11e4-9fc3-f11982ef3857.png)
 
 After installing vagrant it will ask to restart PC.
+
+**Enabling Virtulization**
+
+If Virtulization is not enabled on your machine you have to enable it from BIOS.
+It might be different for your computer's BIOS vendor and version. This is general help article. 
+http://helpdeskgeek.com/how-to/enable-virtualization-in-the-bios/
+
+![virt_bios](https://cloud.githubusercontent.com/assets/517439/9376009/053010f8-4725-11e5-9e19-1c9c1cca4d39.gif)
 
 Now you can use vagrant:
 
