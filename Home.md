@@ -110,6 +110,11 @@ vagrant box add debian75-x64-12 http://192.168.0.100/vagrant/debian75-x64-11.box
 ```
 
 **Start virtual box**
+```bash
+vagrant init debian75-x64-11
+```
+
+
 
 ```bash
 vagrant up
