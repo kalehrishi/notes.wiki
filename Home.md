@@ -106,7 +106,7 @@ Now you can use vagrant:
 
 **Initialize box**
 ```bash
-vagrant box add debian75-x64-12 http://192.168.0.100/vagrant/debian75-x64-11.box
+vagrant box add debian75-x64-11 http://192.168.0.100/vagrant/debian75-x64-11.box
 ```
 
 **Start virtual box**
